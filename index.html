@@ -6,11 +6,11 @@
 <meta name="description" content="Planning, exercices, défis et points de l'école de golf ValGrand.">
 <meta property="og:title" content="École de golf ValGrand">
 <meta property="og:description" content="Ouvrez ce lien et ajoutez l'app sur votre téléphone.">
-<meta property="og:image" content="https://golfvalgrand.github.io/ecole-de-golf/icone-512.png"><meta property="og:type" content="website">
+<meta property="og:image" content="https://golfvalgrand.github.io/ecole-de-golf/tete-512.png"><meta property="og:type" content="website">
 <meta name="theme-color" content="#475872">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="École de golf"><meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="tete-180.png"><link rel="icon" href="tete-192.png">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%}
 body{background:#E9D7AA;color:#1E2733;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -22,17 +22,21 @@ ol{margin:0;padding-left:24px}li{margin:0 0 9px}li:last-child{margin:0}.n{font-s
 button{display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:#475872;color:#fff;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;padding:14px;cursor:pointer;margin:0 0 12px}
 button.s{background:#EFE6DE;color:#1E2733}button:focus-visible{outline:3px solid #1E2733;outline-offset:2px}
 svg{width:20px;height:20px;vertical-align:-4px}
+.barre{display:flex;gap:8px;align-items:center;background:#B9AA85;border-radius:26px;padding:8px;margin:10px 0 4px -24px;color:#fff;font-size:15px}.barre i{font-style:normal;width:36px;text-align:center;opacity:.6;font-size:20px}.barre span{flex:1;display:flex;align-items:center;gap:10px;background:#8f8262;border-radius:20px;padding:5px 8px;overflow:hidden;white-space:nowrap}.barre em{display:flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;border-radius:50%;background:#fff;color:#1E2733;box-shadow:0 0 0 3px #C0392B}.barre svg{vertical-align:0}
 iframe{position:fixed;left:0;top:env(safe-area-inset-top);width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:#E9D7AA}
 [hidden]{display:none!important}
 </style></head><body>
 <main id="accueil" hidden>
-<div class="t"><img src="icone-512.png" alt="Le héron de l'école de golf en train de putter"><h1>École de golf ValGrand</h1><p>Mettez l'app sur votre téléphone, une seule fois.</p></div>
+<div class="t"><img src="tete-512.png" alt="Le héron de l'école de golf avec sa casquette"><h1>École de golf ValGrand</h1><p>Mettez l'app sur votre téléphone, une seule fois.</p></div>
 <div class="c" id="refus" hidden><h2>Lien incomplet</h2>Ouvrez cette page avec le lien complet envoyé dans le groupe WhatsApp. S'il ne marche plus, demandez-le à l'école de golf.</div>
 <button id="installer" hidden>Installer l'app</button>
 <div class="c" id="ios" hidden><h2>Sur iPhone</h2><ol>
-<li>Touchez <b>Partager</b> <svg viewBox="0 0 24 24" fill="none" stroke="#475872" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg> (s'il n'est pas visible, touchez d'abord <b>•••</b>)</li>
-<li>Touchez <b>Sur l'écran d'accueil</b></li><li>Laissez <b>Ouvrir comme app web</b> activé, puis <b>Ajouter</b></li></ol>
-<p class="n">«&nbsp;Sur l'écran d'accueil&nbsp;» n'apparaît pas ? Descendez dans la liste, ou ouvrez ce lien dans Safari.</p></div>
+<li id="saf">En bas de l'écran, touchez les <b>3 traits</b>, à gauche de l'adresse :
+<div class="barre" aria-hidden="true"><i>‹</i><span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg></em>golfvalgrand…</span><i>⧉</i></div></li>
+<li id="chr" hidden>En haut à droite, touchez <b>Partager</b> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li>
+<li id="saf2">Touchez <b>Partager</b> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li>
+<li>Descendez dans la liste et touchez <b>Sur l'écran d'accueil</b></li><li>Touchez <b>Ajouter</b></li></ol>
+<p class="n" id="saf3"><b>Pas de 3 traits ?</b> Touchez directement <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg> ou bien <b>•••</b> puis Partager.</p></div>
 <div class="c" id="android" hidden><h2>Sur Android</h2><ol><li>Touchez les <b>3 points ⋮</b> en haut à droite</li><li>Touchez <b>Ajouter à l'écran d'accueil</b> ou <b>Installer</b></li><li>Validez</li></ol>
 <p class="n">Rien de tout ça dans le menu ? Touchez «&nbsp;Ouvrir dans Chrome&nbsp;», puis recommencez.</p></div>
 <div class="c" id="fait" hidden><h2>C'est fait</h2>Le héron est sur votre téléphone. Vous pouvez fermer cette page.</div>
@@ -52,7 +56,7 @@ var ADRESSE = 'https://script.google.com/macros/s/AKfycbyPNxkpJmwz6SMppvWKMGBpSi
   var app=function(){var f=document.createElement('iframe');f.title='École de golf ValGrand';f.allow='clipboard-write; web-share';f.src=ADRESSE+'?k='+encodeURIComponent(cle);document.body.appendChild(f);voir('accueil',0)};
   var installee=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
   if(installee&&cle)return app();
-  voir('accueil',1);voir('refus',!cle);voir('ouvrir',!!cle);voir('ios',ios&&cle);voir('android',android&&cle);
+  voir('accueil',1);voir('refus',!cle);voir('ouvrir',!!cle);voir('ios',ios&&cle);if(/CriOS/.test(ua)){voir('saf',0);voir('saf2',0);voir('saf3',0);voir('chr',1)}voir('android',android&&cle);
   $('ouvrir').onclick=app;var inv;
   addEventListener('beforeinstallprompt',function(e){if(!cle)return;e.preventDefault();inv=e;voir('installer',1);voir('android',0)});
   $('installer').onclick=function(){if(inv){inv.prompt();inv=null;voir('installer',0);voir('android',android)}};
