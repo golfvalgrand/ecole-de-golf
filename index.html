@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>École de golf</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Planning, exercices, défis et points de l'école de golf ValGrand.">
+<meta property="og:title" content="École de golf ValGrand">
+<meta property="og:description" content="Ouvrez ce lien et ajoutez l'app sur votre téléphone.">
+<meta property="og:image" content="https://golfvalgrand.github.io/ecole-de-golf/icone-512.png"><meta property="og:type" content="website">
+<meta name="theme-color" content="#475872">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="École de golf"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-192.png">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:#E9D7AA;color:#1E2733;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:440px;margin:0 auto;padding:28px 20px calc(28px + env(safe-area-inset-bottom))}
+.t{text-align:center}.t img{width:132px;height:132px;border-radius:30px;box-shadow:0 6px 20px #1e273340}
+h1{font-size:25px;line-height:1.2;margin:16px 0 4px;color:#2F3A4B}.t p{margin:0 0 20px}
+.c{background:#fff;border-radius:16px;padding:18px 20px;margin:0 0 16px}h2{font-size:18px;margin:0 0 10px;color:#2F3A4B}
+ol{margin:0;padding-left:24px}li{margin:0 0 9px}li:last-child{margin:0}.n{font-size:15px;margin:12px 0 0;color:#4C586B}
+button{display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:#475872;color:#fff;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;padding:14px;cursor:pointer;margin:0 0 12px}
+button.s{background:#EFE6DE;color:#1E2733}button:focus-visible{outline:3px solid #1E2733;outline-offset:2px}
+svg{width:20px;height:20px;vertical-align:-4px}
+iframe{position:fixed;left:0;top:env(safe-area-inset-top);width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:#E9D7AA}
+[hidden]{display:none!important}
+</style></head><body>
+<main id="accueil" hidden>
+<div class="t"><img src="icone-512.png" alt="Le héron de l'école de golf en train de putter"><h1>École de golf ValGrand</h1><p>Mettez l'app sur votre téléphone, une seule fois.</p></div>
+<div class="c" id="refus" hidden><h2>Lien incomplet</h2>Ouvrez cette page avec le lien complet envoyé dans le groupe WhatsApp. S'il ne marche plus, demandez-le à l'école de golf.</div>
+<button id="installer" hidden>Installer l'app</button>
+<div class="c" id="ios" hidden><h2>Sur iPhone</h2><ol>
+<li>Touchez <b>Partager</b> <svg viewBox="0 0 24 24" fill="none" stroke="#475872" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg> (s'il n'est pas visible, touchez d'abord <b>•••</b>)</li>
+<li>Touchez <b>Sur l'écran d'accueil</b></li><li>Laissez <b>Ouvrir comme app web</b> activé, puis <b>Ajouter</b></li></ol>
+<p class="n">«&nbsp;Sur l'écran d'accueil&nbsp;» n'apparaît pas ? Descendez dans la liste, ou ouvrez ce lien dans Safari.</p></div>
+<div class="c" id="android" hidden><h2>Sur Android</h2><ol><li>Touchez les <b>3 points ⋮</b> en haut à droite</li><li>Touchez <b>Ajouter à l'écran d'accueil</b> ou <b>Installer</b></li><li>Validez</li></ol>
+<p class="n">Rien de tout ça dans le menu ? Touchez «&nbsp;Ouvrir dans Chrome&nbsp;», puis recommencez.</p></div>
+<div class="c" id="fait" hidden><h2>C'est fait</h2>Le héron est sur votre téléphone. Vous pouvez fermer cette page.</div>
+<button id="ouvrir" class="s">Ouvrir sans installer</button>
+</main>
+<script>
+/* Adresse de l'app Google, jusqu'à /exec. Ne jamais écrire la clé des familles ici : cette page est publique. */
+var ADRESSE = 'https://script.google.com/macros/s/AKfycbyPNxkpJmwz6SMppvWKMGBpSiDxQ2PF--G9zZ5ok31VAA1BWQKdymwizDZb78r_l0rk/exec';
+(function(){
+  var $=function(i){return document.getElementById(i)},voir=function(i,o){$(i).hidden=!o};
+  var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),android=/Android/.test(ua);
+  var cle=new URLSearchParams(location.search).get('k')||'';
+  try{if(cle)localStorage.setItem('edg_lien',cle);else cle=localStorage.getItem('edg_lien')||''}catch(e){}
+  if(!/^[\w-]{8,200}$/.test(cle))cle='';
+  /* iPhone garde l'adresse complète de la page ; Android lit le fichier app.webmanifest. */
+  if(!ios){var l=document.createElement('link');l.rel='manifest';l.href='app.webmanifest';document.head.appendChild(l)}
+  var app=function(){var f=document.createElement('iframe');f.title='École de golf ValGrand';f.allow='clipboard-write; web-share';f.src=ADRESSE+'?k='+encodeURIComponent(cle);document.body.appendChild(f);voir('accueil',0)};
+  var installee=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+  if(installee&&cle)return app();
+  voir('accueil',1);voir('refus',!cle);voir('ouvrir',!!cle);voir('ios',ios&&cle);voir('android',android&&cle);
+  $('ouvrir').onclick=app;var inv;
+  addEventListener('beforeinstallprompt',function(e){if(!cle)return;e.preventDefault();inv=e;voir('installer',1);voir('android',0)});
+  $('installer').onclick=function(){if(inv){inv.prompt();inv=null;voir('installer',0);voir('android',android)}};
+  addEventListener('appinstalled',function(){voir('fait',1);voir('installer',0);voir('android',0)});
+})();
+</script></body></html>
